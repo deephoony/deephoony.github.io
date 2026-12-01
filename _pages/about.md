@@ -98,7 +98,7 @@ latest_posts:
 
 I am a Ph.D. candidate in the Department of [Computer Science and Engineering](https://cse.snu.ac.kr/en) at [Seoul National University](https://en.snu.ac.kr/index.html), advised by [Byoung-Tak Zhang](https://bi.snu.ac.kr/members/byoung-tak-zhang.html).
 
-My research focuses on how reinforcement-learning agents can learn to learn: building useful task representations, generalizing across tasks, and adapting quickly to unfamiliar environments. I am especially interested in meta-reinforcement learning and offline reinforcement learning, where I study task representations that stay reliable as the task changes. I also have a strong interest in continual reinforcement learning and out-of-distribution generalization.
+My research focuses on how reinforcement-learning agents can learn to learn. That involves building useful task representations, generalizing across tasks, and adapting quickly to unfamiliar environments. I am especially interested in meta-reinforcement learning and offline reinforcement learning, where I study task representations that stay reliable as the task changes. I also have a strong interest in continual reinforcement learning and out-of-distribution generalization.
 
 Before beginning my Ph.D., I worked as a researcher at the [AI Institute of Seoul National University (AIIS)](https://aiis.snu.ac.kr/eng/index_new.php) and received my B.S. in Computer Science and Engineering from [Dongguk University](https://www.dongguk.edu/eng/main).
 
