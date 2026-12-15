@@ -142,11 +142,13 @@ Outside research, I play tennis 🎾 and Go ⚫⚪, and I am a big fan of [Carlo
       <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>Reframing Video Inverse Tone Mapping as Blind Posterior Inference via Latent Luminance Supervision</div>
       <div class="author">Hanwool Sul, <strong>Chang-Hoon Jeong</strong>, Kisung Shin, Bomseok Park, Donghoon Cha, Hansl von Kwon, Ku DoHyung, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
       <div class="periodical"><em>AAAI Conference on Artificial Intelligence (AAAI), 2027</em></div>
+      <div class="links"><a class="btn btn-sm z-depth-0" href="https://arxiv.org/pdf/2611.15146" role="button">PDF</a></div>
     </li>
     <li>
       <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning</div>
       <div class="author">Kisung Shin, <strong>Chang-Hoon Jeong</strong>, Hanwool Sul, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
       <div class="periodical"><em>AAAI Conference on Artificial Intelligence (AAAI), 2027</em></div>
+      <div class="links"><a class="btn btn-sm z-depth-0" href="https://arxiv.org/pdf/2612.22921" role="button">PDF</a></div>
     </li>
     <li>
       <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>Pessimistic Latent Task-aware Optimization for Robust Offline Meta-Reinforcement Learning</div>
