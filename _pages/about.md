@@ -1,7 +1,6 @@
 ---
 layout: about
 permalink: /
-subtitle: kevinjeong-at-snu-ac-kr
 
 profile:
   align: right
@@ -28,6 +27,32 @@ latest_posts:
   html[data-theme="dark"] .post article {
     --global-theme-color: #58a6ff;
     --global-hover-color: #79b8ff;
+  }
+
+  .profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 1.25rem;
+    margin: 0 0 1.5rem;
+    font-size: 0.95em;
+  }
+
+  .profile-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42em;
+    color: var(--global-theme-color);
+    text-decoration: none;
+  }
+
+  .profile-links a:hover {
+    color: var(--global-hover-color);
+    text-decoration: underline;
+  }
+
+  .profile-links i {
+    font-size: 1.05em;
+    line-height: 1;
   }
 
   .pub-marker {
@@ -95,6 +120,12 @@ latest_posts:
     }
   }
 </style>
+
+<div class="profile-links">
+  <a href="mailto:kevinjeong@snu.ac.kr"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
+  <a href="{{ '/assets/pdf/chang-hoon-jeong-cv.pdf' | relative_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i>CV</a>
+  <a href="https://github.com/deephoony"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+</div>
 
 I am a Ph.D. candidate in the Department of [Computer Science and Engineering](https://cse.snu.ac.kr/en) at [Seoul National University](https://en.snu.ac.kr/index.html), advised by [Byoung-Tak Zhang](https://bi.snu.ac.kr/members/byoung-tak-zhang.html).
 
