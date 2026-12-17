@@ -123,10 +123,10 @@ Outside research, I play tennis 🎾 and Go ⚫⚪, and I am a big fan of [Carlo
 <p>
   <strong>
     <span class="pub-marker pub-book" role="img" aria-label="Book"></span>1 Book ·
-    <span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>3 Conferences ·
+    <span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>5 Conferences ·
     <span class="pub-marker pub-journal" role="img" aria-label="Journal"></span>1 Journal ·
     <span class="pub-marker pub-workshop" role="img" aria-label="Workshop"></span>3 Workshops ·
-    <span class="pub-marker pub-review" role="img" aria-label="Under Review"></span>8 Under Review
+    <span class="pub-marker pub-review" role="img" aria-label="Under Review"></span>6 Under Review
   </strong>
 </p>
 
@@ -139,15 +139,25 @@ Outside research, I play tennis 🎾 and Go ⚫⚪, and I am a big fan of [Carlo
       <div class="links"><a class="btn btn-sm z-depth-0" href="https://wikibook.co.kr/metalearning/" role="button">Book</a></div>
     </li>
     <li>
+      <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>What In-Context Reinforcement Learners Infer About Unseen Tasks</div>
+      <div class="author"><strong>Chang-Hoon Jeong</strong>, Kisung Shin<sup>*</sup>, Hanwool Sul<sup>*</sup>, Luna Sung-eun Jang<sup>*</sup>, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
+      <div class="periodical"><em>International Conference on Learning Representations (ICLR)</em>, 2027</div>
+    </li>
+    <li>
+      <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>Why Subspace Protection Needs a Fixed Rank and Neuron Recycling in Task-Free Continual Learning</div>
+      <div class="author">Kisung Shin, <strong>Chang-Hoon Jeong</strong>, Hanwool Sul, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
+      <div class="periodical"><em>International Conference on Learning Representations (ICLR)</em>, 2027</div>
+    </li>
+    <li>
       <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>Reframing Video Inverse Tone Mapping as Blind Posterior Inference via Latent Luminance Supervision</div>
       <div class="author">Hanwool Sul, <strong>Chang-Hoon Jeong</strong>, Kisung Shin, Bomseok Park, Donghoon Cha, Hansl von Kwon, Ku DoHyung, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
-      <div class="periodical"><em>AAAI Conference on Artificial Intelligence (AAAI), 2027</em></div>
+      <div class="periodical"><em>AAAI Conference on Artificial Intelligence (AAAI)</em>, 2027</div>
       <div class="links"><a class="btn btn-sm z-depth-0" href="https://arxiv.org/pdf/2611.15146" role="button">PDF</a></div>
     </li>
     <li>
       <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning</div>
       <div class="author">Kisung Shin, <strong>Chang-Hoon Jeong</strong>, Hanwool Sul, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
-      <div class="periodical"><em>AAAI Conference on Artificial Intelligence (AAAI), 2027</em></div>
+      <div class="periodical"><em>AAAI Conference on Artificial Intelligence (AAAI)</em>, 2027</div>
       <div class="links"><a class="btn btn-sm z-depth-0" href="https://arxiv.org/pdf/2612.22921" role="button">PDF</a></div>
     </li>
     <li>
@@ -180,18 +190,8 @@ Outside research, I play tennis 🎾 and Go ⚫⚪, and I am a big fan of [Carlo
       <div class="links"><a class="btn btn-sm z-depth-0" href="https://ctrlgenworkshop.github.io/camready/40/CameraReady/NIPS_Workshop_camera_ready.pdf" role="button">PDF</a></div>
     </li>
     <li>
-      <div class="title"><span class="pub-marker pub-review" role="img" aria-label="Under Review"></span>What In-Context Reinforcement Learners Infer About Unseen Tasks</div>
-      <div class="author"><strong>Chang-Hoon Jeong</strong>, Kisung Shin<sup>*</sup>, Hanwool Sul<sup>*</sup>, Luna Sung-eun Jang<sup>*</sup>, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
-      <div class="periodical"><em>Under Review</em></div>
-    </li>
-    <li>
       <div class="title"><span class="pub-marker pub-review" role="img" aria-label="Under Review"></span>Exploratory Prompting for In-Context Reinforcement Learning</div>
       <div class="author"><strong>Chang-Hoon Jeong</strong>, Luna Sung-eun Jang, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
-      <div class="periodical"><em>Under Review</em></div>
-    </li>
-    <li>
-      <div class="title"><span class="pub-marker pub-review" role="img" aria-label="Under Review"></span>Why Subspace Protection Needs a Fixed Rank and Neuron Recycling in Task-Free Continual Learning</div>
-      <div class="author">Kisung Shin, <strong>Chang-Hoon Jeong</strong>, Hanwool Sul, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
       <div class="periodical"><em>Under Review</em></div>
     </li>
     <li>
