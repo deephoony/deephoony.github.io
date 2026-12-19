@@ -164,9 +164,9 @@ Outside research, I play tennis 🎾 and Go ⚫⚪, and I am a big fan of [Carlo
   <ol class="bibliography">
     <li>
       <div class="title"><span class="pub-marker pub-book" role="img" aria-label="Book"></span>Meta-Learning for Everyone: Building Few-Shot Learning Models and Fast Reinforcement Learning Agents with PyTorch</div>
-      <div class="author"><strong>Chang-Hoon Jeong</strong>, <a href="https://www.linkedin.com/in/seung-hyun-lee-abb99a109/">Seung-Hyun Lee</a>, Dongmin Lee, Luna Sung-eun Jang, <a href="https://www.seungjaeryanlee.com/">Seungjae Ryan Lee</a>, and Seungje Yoon; reviewed by <a href="https://sites.google.com/view/sungjoon-choi/home?authuser=0">Sungjoon Choi</a></div>
+      <div class="author"><strong>Chang-Hoon Jeong</strong>, Seung-Hyun Lee, Dongmin Lee, Luna Sung-eun Jang, <a href="https://www.seungjaeryanlee.com/">Seungjae Ryan Lee</a>, and Seungje Yoon; reviewed by <a href="https://sites.google.com/view/sungjoon-choi/home?authuser=0">Sungjoon Choi</a></div>
       <div class="periodical"><em>Wikibooks</em>, 2022</div>
-      <div class="links"><a class="btn btn-sm z-depth-0" href="https://wikibook.co.kr/metalearning/" role="button">Book</a></div>
+      <div class="links"><a class="btn btn-sm z-depth-0" href="https://wikibook.co.kr/metalearning/" role="button">Book</a><a class="btn btn-sm z-depth-0" href="https://github.com/dongminlee94/meta-learning-for-everyone" role="button">Code</a></div>
     </li>
     <li>
       <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>What In-Context Reinforcement Learners Infer About Unseen Tasks</div>
