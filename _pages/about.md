@@ -138,6 +138,7 @@ Outside research, I play tennis 🎾 and Go ⚫⚪, and I am a big fan of [Carlo
   <a href="#research-interests">Research Interests</a>
   <a href="#selected-publications">Selected Publications</a>
   <a href="#teaching-experience">Teaching Experience</a>
+  <a href="#academic-service">Academic Service</a>
 </nav>
 
 ## Research Interests
@@ -261,3 +262,8 @@ Outside research, I play tennis 🎾 and Go ⚫⚪, and I am a big fan of [Carlo
 - **Teaching Assistant** · Artificial Intelligence, Seoul National University (Spring 2022, Spring 2023)
 - **Teaching Assistant** · Data Structure, Dongguk University (Spring 2019)
 - **Teaching Assistant** · Machine Learning, Dongguk University (Spring 2018)
+
+## Academic Service
+
+- **Reviewer** · Conference on Neural Information Processing Systems (NeurIPS)
+- **Reviewer** · IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
