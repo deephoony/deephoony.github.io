@@ -173,6 +173,7 @@ Outside research, I play tennis 🎾 and Go ⚫⚪, and I am a big fan of [Carlo
       <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>What In-Context Reinforcement Learners Infer About Unseen Tasks</div>
       <div class="author"><strong>Chang-Hoon Jeong</strong>, Kisung Shin<sup>*</sup>, Hanwool Sul<sup>*</sup>, Luna Sung-eun Jang<sup>*</sup>, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
       <div class="periodical"><em>International Conference on Learning Representations (ICLR)</em>, 2027</div>
+      <div class="links"><a class="btn btn-sm z-depth-0" href="https://arxiv.org/pdf/2612.32402" role="button">PDF</a><a class="btn btn-sm z-depth-0" href="https://github.com/deephoony/hullsnap" role="button">Code</a></div>
     </li>
     <li>
       <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>Why Subspace Protection Needs a Fixed Rank and Neuron Recycling in Task-Free Continual Learning</div>
