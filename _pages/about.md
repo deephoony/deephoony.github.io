@@ -182,7 +182,7 @@ Outside research, I play tennis 🎾 and Go ⚫⚪, and I am a big fan of [Carlo
     <li>
       <div class="title"><span class="pub-marker pub-conference" role="img" aria-label="Conference"></span>Reframing Video Inverse Tone Mapping as Blind Posterior Inference via Latent Luminance Supervision</div>
       <div class="author">Hanwool Sul, <strong>Chang-Hoon Jeong</strong>, Kisung Shin, Bomseok Park, Donghoon Cha, Hansl von Kwon, Ku DoHyung, and <a href="https://bi.snu.ac.kr/members/byoung-tak-zhang.html">Byoung-Tak Zhang</a><sup>&dagger;</sup></div>
-      <div class="periodical"><em>AAAI Conference on Artificial Intelligence (AAAI)</em>, 2027</div>
+      <div class="periodical"><em>AAAI Conference on Artificial Intelligence (AAAI)</em>, 2027 (Oral Presentation)</div>
       <div class="links"><a class="btn btn-sm z-depth-0" href="https://arxiv.org/pdf/2611.15146" role="button">PDF</a></div>
     </li>
     <li>
