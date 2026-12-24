@@ -121,7 +121,6 @@ latest_posts:
 <div class="profile-links">
   <a href="mailto:kevinjeong@snu.ac.kr"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
   <a href="{{ '/assets/pdf/chang-hoon-jeong-cv.pdf' | relative_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i>CV</a>
-  <a href="https://scholar.google.com/citations?user=osu6srUAAAAJ"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i>Google Scholar</a>
   <a href="https://github.com/deephoony"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
   <a href="https://www.linkedin.com/in/chang-hoon-jeong-71b536139/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
 </div>
